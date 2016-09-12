@@ -1,5 +1,3 @@
-DDCS FORMS (Delphi XE10)
-========================
 To install the DDCSFramework from source load the project DDCSFramework.dproj and then in the project manager you can right click the package name "DDCSFramework.bpl" and select install.
 
 To load from DDCSFramework.bpl you can select the "Component" option "Install Packages" then select ADD and navigate to the .bpl and open.
