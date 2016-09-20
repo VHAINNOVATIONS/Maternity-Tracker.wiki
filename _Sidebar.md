@@ -1,2 +1,2 @@
-* Installation
+[Installation](README.md)
 * Quick Start
