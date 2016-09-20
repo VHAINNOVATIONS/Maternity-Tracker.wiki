@@ -1,2 +1,2 @@
 [Installation](https://github.com/VHAINNOVATIONS/Maternity-Tracker)
-* Quick Start
+[Quick Start](https://github.com/VHAINNOVATIONS/Maternity-Tracker/tree/master/DDCS)
